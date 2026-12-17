@@ -18,3 +18,6 @@ RUN pip install --no-cache-dir transformers==5.24.1 accelerate soundfile numpy
 RUN python -c "import torch, diffusers, transformers, soundfile; \
 from diffusers import ModularPipeline, ComponentsManager; \
 print('MM3_STACK_OK', torch.__version__, diffusers.__version__, transformers.__version__)"
+
+# keep the container alive on headless hosts (python:slim's default CMD exits 0)
+CMD ["sleep", "infinity"]
