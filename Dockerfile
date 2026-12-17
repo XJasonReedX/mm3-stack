@@ -10,7 +10,7 @@ RUN pip install --no-cache-dir torch==2.15.0+cu132 \
     --index-url https://download.pytorch.org/whl/cu132
 
 RUN pip install --no-cache-dir \
-    https://github.com/huggingface/diffusers/archive/2da7040be1a2e5f2fcbc8b985083342a308f5a86.zip
+    https://github.com/huggingface/diffusers/archive/ef7ba9b21e62.zip
 
 RUN pip install --no-cache-dir transformers==5.24.1 accelerate soundfile numpy
 
